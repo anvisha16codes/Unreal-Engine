@@ -1,0 +1,23 @@
+# Unreal Engine base
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# IGNORE this huge file that breaks GitHub (over 100 MB)
+Content/MigratedFX/SmokeSwirl_3_Flipbook_CHANNELPACK.uasset
+
+# User/editor/temp stuff
+*.suo
+*.user
+*.userprefs
+*.log
+*.vs/
+*.pdb
+*.opensdf
+*.sdf
+*.VC.db
+.vscode/
+.idea/
+.DS_Store
